@@ -1,10 +1,10 @@
 # DbWebAPI - ASP.Net Core Web Service Demo
 
-This OpenAPI Web Service uses an in-memory database to hold mock-up's of various food industry regulatory documents. 
+This demonstration of an OpenAPI Web Service uses an in-memory database to hold mock-up's of various food industry regulatory documents. 
 
 The governments 'Food Standards Agency' require these documents to be archived and held by catering companies as a record, of their compliance with UK food hygiene regulation.
 
-A Xamarin Mobile Application manages the business requirements of the regulation, and uses the CRUD operations of the REST API service to access the document archive.
+A Xamarin Mobile Application manages the business requirements of the regulation, and uses the REST API service to access the document archive.
 
 The API demonstrates Three Web Services...
 
